@@ -152,7 +152,7 @@
    "codigo": 200,
    "estado": "ok",
    "nivel": "declarada",
-   "url": "https://secihti.mx/"
+   "url": "https://conahcyt.mx/"
   },
   "becas-de-posgrado-fundacion-la-caixa-fundacion-la-caixa": {
    "codigo": 200,
@@ -371,7 +371,7 @@
    "codigo": 200,
    "estado": "ok",
    "nivel": "declarada",
-   "url": "https://www.studyinkorea.go.kr/ko/main.do;jsessionid=TTe4DXq_a31pDQRNIWXpGrt7IRDG0i3aTheiaa59.studyinkorea20"
+   "url": "https://www.studyinkorea.go.kr/ko/main.do;jsessionid=rbj6vIYZY1hIRMbM_PGYkU8k2P71-R2-bHs_pJY3.studyinkorea10"
   },
   "google-developer-scholarship-google": {
    "codigo": 200,
@@ -482,15 +482,14 @@
    "url": "https://www.shanghai.gov.cn/"
   },
   "singapore-international-graduate-award-singa-a-star-singapur": {
-   "codigo": 202,
+   "codigo": 200,
    "estado": "ok",
-   "nivel": "declarada",
-   "url": "https://www.a-star.edu.sg/singa"
+   "nivel": "portada",
+   "url": "https://www.a-star.edu.sg/"
   },
   "stipendium-hungaricum-gobierno-de-hungria": {
-   "alternativa": "https://www.google.com/search?q=site%3Astipendiumhungaricum.hu+Stipendium+Hungaricum",
-   "codigo": 0,
-   "estado": "sin_respuesta",
+   "codigo": 200,
+   "estado": "ok",
    "nivel": "declarada",
    "url": "https://stipendiumhungaricum.hu/"
   },
@@ -525,7 +524,7 @@
    "url": "https://yenchingacademy.pku.edu.cn/"
   }
  },
- "generado_en": "2026-11-09T14:44:32Z",
+ "generado_en": "2026-11-16T14:21:03Z",
  "instituciones": {
   "aalto": {
    "codigo": 200,
@@ -650,8 +649,8 @@
   "eafit": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://www.eafit.edu.co/posgrados"
+   "nivel": "declarada",
+   "url": "https://www.eafit.edu.co/programas/posgrado"
   },
   "edinburgh": {
    "codigo": 200,
@@ -792,11 +791,10 @@
    "url": "https://acad.iitb.ac.in/admissions/bachelors"
   },
   "incae": {
-   "alternativa": "https://www.google.com/search?q=site%3Aincae.edu+posgrado+maestr%C3%ADa+doctorado",
-   "codigo": 0,
-   "estado": "sin_respuesta",
-   "nivel": "portada",
-   "url": "https://www.incae.edu/"
+   "codigo": 202,
+   "estado": "ok",
+   "nivel": "declarada",
+   "url": "https://www.incae.edu/es/programas"
   },
   "intec": {
    "codigo": 200,
@@ -956,10 +954,10 @@
    "url": "https://www.nus.edu.sg/education/graduate-programmes"
   },
   "nyu": {
-   "codigo": 405,
-   "estado": "protegido",
+   "codigo": 202,
+   "estado": "ok",
    "nivel": "declarada",
-   "url": "https://www.nyu.edu/academics/graduate.html"
+   "url": "https://www.nyu.edu/academics/graduate.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1"
   },
   "ort-uy": {
    "codigo": 200,
@@ -1028,10 +1026,11 @@
    "url": "https://posgrado.pucp.edu.pe/"
   },
   "qu-qa": {
-   "codigo": 200,
-   "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://www.qu.edu.qa/ar/Research/graduate-studies/Pages/default.aspx"
+   "alternativa": "https://www.google.com/search?q=site%3Aqu.edu.qa+posgrado+maestr%C3%ADa+doctorado",
+   "codigo": 0,
+   "estado": "sin_respuesta",
+   "nivel": "portada",
+   "url": "https://www.qu.edu.qa/"
   },
   "rwth": {
    "codigo": 200,
@@ -1054,8 +1053,8 @@
   "snu": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://admission.snu.ac.kr/undergraduate/notice"
+   "nivel": "portada",
+   "url": "https://snucert.snu.ac.kr/waf/error.html"
   },
   "sorbonne": {
    "codigo": 200,
@@ -1090,8 +1089,8 @@
   "tec": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "portada",
-   "url": "https://tec.mx/es"
+   "nivel": "descubierta",
+   "url": "https://maestriasydiplomados.tec.mx/programas/posgrados"
   },
   "tec-cr": {
    "codigo": 200,
@@ -1277,7 +1276,7 @@
    "codigo": 200,
    "estado": "ok",
    "nivel": "descubierta",
-   "url": "https://www.ucr.ac.cr/actividades/sep/2026/11/09/ingreso-a-la-maestria-academica-en-ciencias-morfologicas.html"
+   "url": "https://www.ucr.ac.cr/actividades/sep/2026/11/09/ingreso-a-la-maestria-profesional-en-ensenanza-del-ingles-como-lengua-extranjera.html"
   },
   "ucsm": {
    "codigo": 403,
@@ -1328,16 +1327,17 @@
    "url": "https://www.udea.edu.co/wps/portal/udea/web/inicio/estudiar-udea/quiero-estudiar-udea/posgrado"
   },
   "udec": {
-   "codigo": 200,
-   "estado": "ok",
+   "alternativa": "https://www.google.com/search?q=site%3Audec.cl+posgrado+maestr%C3%ADa+doctorado",
+   "codigo": 0,
+   "estado": "sin_respuesta",
    "nivel": "portada",
    "url": "https://www.udec.cl/"
   },
   "udelar": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://udelar.edu.uy/convocatoria/se-extendio-el-plazo-de-la-convocatoria-beca-de-doctorado-en-ciencias-agrarias"
+   "nivel": "portada",
+   "url": "https://udelar.edu.uy/"
   },
   "udep": {
    "codigo": 200,
@@ -1400,11 +1400,10 @@
    "url": "https://www.uh.cu/estudios/postgrado/"
   },
   "ui-id": {
-   "alternativa": "https://www.google.com/search?q=site%3Aui.ac.id+posgrado+maestr%C3%ADa+doctorado",
-   "codigo": 0,
-   "estado": "sin_respuesta",
-   "nivel": "portada",
-   "url": "https://www.ui.ac.id/"
+   "codigo": 200,
+   "estado": "ok",
+   "nivel": "declarada",
+   "url": "https://www.ui.ac.id/en/education-and-health-services-for-construction-workers-and-students-in-the-ikn-area/"
   },
   "uio": {
    "codigo": 200,
@@ -1456,10 +1455,11 @@
    "url": "https://www.umich.edu/academics/"
   },
   "umsa": {
-   "codigo": 200,
-   "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://dipgis.umsa.bo/?page_id=5405"
+   "alternativa": "https://www.google.com/search?q=site%3Aumsa.bo+posgrado+maestr%C3%ADa+doctorado",
+   "codigo": 0,
+   "estado": "sin_respuesta",
+   "nivel": "portada",
+   "url": "https://www.umsa.bo/"
   },
   "una-py": {
    "codigo": 200,
@@ -1631,11 +1631,10 @@
    "url": "https://unife.edu.pe/posgrado/"
   },
   "unilag": {
-   "alternativa": "https://www.google.com/search?q=site%3Aunilag.edu.ng+posgrado+maestr%C3%ADa+doctorado",
-   "codigo": 0,
-   "estado": "sin_respuesta",
-   "nivel": "portada",
-   "url": "https://www.unilag.edu.ng/"
+   "codigo": 200,
+   "estado": "ok",
+   "nivel": "declarada",
+   "url": "https://unilag.edu.ng/postgraduate-education-key-to-nigerias-transformation-says-former-head-of-service-at-unilag-annual-lecture/"
   },
   "uninorte": {
    "codigo": 200,
@@ -1668,17 +1667,16 @@
    "url": "https://www.unjbg.edu.pe/"
   },
   "unjfsc": {
-   "alternativa": "https://www.google.com/search?q=site%3Aunjfsc.edu.pe+posgrado+maestr%C3%ADa+doctorado",
-   "codigo": 0,
-   "estado": "sin_respuesta",
-   "nivel": "portada",
-   "url": "https://www.unjfsc.edu.pe/"
+   "codigo": 200,
+   "estado": "ok",
+   "nivel": "declarada",
+   "url": "https://unjfsc.edu.pe/posgrado/"
   },
   "unmsm": {
-   "codigo": 0,
-   "estado": "manual",
+   "codigo": 200,
+   "estado": "ok",
    "nivel": "manual",
-   "url": "https://unmsm.edu.pe/"
+   "url": "https://www.unmsm.edu.pe/"
   },
   "unp": {
    "codigo": 200,
@@ -1747,10 +1745,10 @@
    "url": "https://www.unu.edu.pe/posgrado/"
   },
   "uoa": {
-   "codigo": 403,
-   "estado": "protegido",
-   "nivel": "declarada",
-   "url": "https://www.uoa.gr/en/studies"
+   "codigo": 200,
+   "estado": "ok",
+   "nivel": "descubierta",
+   "url": "https://www.uoa.gr/webmaster"
   },
   "uoc": {
    "codigo": 200,
@@ -1808,11 +1806,10 @@
    "url": "https://upch.edu.pe/"
   },
   "upeu": {
-   "alternativa": "https://www.google.com/search?q=site%3Aupeu.edu.pe+posgrado+maestr%C3%ADa+doctorado",
-   "codigo": 0,
-   "estado": "sin_respuesta",
-   "nivel": "portada",
-   "url": "https://www.upeu.edu.pe/"
+   "codigo": 202,
+   "estado": "ok",
+   "nivel": "declarada",
+   "url": "https://www.upeu.edu.pe/posgrado"
   },
   "upm": {
    "codigo": 200,
@@ -1833,8 +1830,9 @@
    "url": "https://www.up.pt/portal/en/study/bachelors-and-integrated-masters-degrees/why-uporto/"
   },
   "uppsala": {
-   "codigo": 200,
-   "estado": "ok",
+   "alternativa": "https://www.google.com/search?q=site%3Auu.se+posgrado+maestr%C3%ADa+doctorado",
+   "codigo": 0,
+   "estado": "sin_respuesta",
    "nivel": "portada",
    "url": "https://www.uu.se/"
   },
@@ -1854,7 +1852,7 @@
    "codigo": 200,
    "estado": "ok",
    "nivel": "descubierta",
-   "url": "https://postgrado.upt.edu.pe/web/"
+   "url": "https://aulaespg.upt.edu.pe/"
   },
   "upv": {
    "codigo": 200,
@@ -2029,15 +2027,15 @@
  "resumen": {
   "becas": {
    "manual": 1,
-   "ok": 68,
+   "ok": 69,
    "protegido": 9,
-   "sin_respuesta": 8
+   "sin_respuesta": 7
   },
   "instituciones": {
-   "manual": 18,
-   "ok": 209,
-   "protegido": 11,
-   "sin_respuesta": 10
+   "manual": 17,
+   "ok": 213,
+   "protegido": 9,
+   "sin_respuesta": 9
   }
  }
 }
