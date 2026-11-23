@@ -51,7 +51,7 @@
   ],
   "destacada": true,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -100,7 +100,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -156,7 +156,7 @@
   ],
   "destacada": true,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -208,7 +208,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -256,7 +256,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -308,8 +308,8 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
-  "enlace_ok": true
+  "enlace_verificado": "2026-11-23",
+  "enlace_ok": false
  },
  {
   "id": "becas-fundacion-carolina-fundacion-carolina",
@@ -359,7 +359,7 @@
   ],
   "destacada": true,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -409,7 +409,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -464,7 +464,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -514,7 +514,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -566,9 +566,9 @@
   ],
   "destacada": false,
   "fuente": "web-oficial",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true,
-  "requisitos_actualizados": "2026-11-16"
+  "requisitos_actualizados": "2026-11-23"
  },
  {
   "id": "becas-anid-chile-agencia-nacional-de-investigacion-y-desarrollo",
@@ -619,7 +619,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -670,7 +670,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -723,9 +723,9 @@
   ],
   "destacada": true,
   "fuente": "web-oficial",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true,
-  "requisitos_actualizados": "2026-11-16"
+  "requisitos_actualizados": "2026-11-23"
  },
  {
   "id": "erasmus-mundus-joint-masters-comision-europea",
@@ -777,9 +777,9 @@
   ],
   "destacada": true,
   "fuente": "web-oficial",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true,
-  "requisitos_actualizados": "2026-11-16"
+  "requisitos_actualizados": "2026-11-23"
  },
  {
   "id": "becas-daad-para-posgrado-servicio-aleman-de-intercambio-academico",
@@ -830,7 +830,7 @@
   ],
   "destacada": true,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -885,7 +885,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -937,9 +937,9 @@
   ],
   "destacada": false,
   "fuente": "web-oficial",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true,
-  "requisitos_actualizados": "2026-11-16"
+  "requisitos_actualizados": "2026-11-23"
  },
  {
   "id": "stipendium-hungaricum-gobierno-de-hungria",
@@ -989,7 +989,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -1026,7 +1026,7 @@
   "edad_max": 40,
   "duracion_meses": 12,
   "fecha_apertura": "2025-12-01",
-  "fecha_cierre": "2026-02-28",
+  "fecha_cierre": "2026-11-24",
   "costo_postulacion_usd": 0,
   "idiomas": [
    "Español"
@@ -1042,8 +1042,9 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
-  "enlace_ok": false
+  "enlace_verificado": "2026-11-23",
+  "enlace_ok": false,
+  "fecha_cierre_detectada": "2026-11-24"
  },
  {
   "id": "gates-cambridge-scholarship-universidad-de-cambridge",
@@ -1096,9 +1097,9 @@
   ],
   "destacada": true,
   "fuente": "web-oficial",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true,
-  "requisitos_actualizados": "2026-11-16"
+  "requisitos_actualizados": "2026-11-23"
  },
  {
   "id": "rhodes-scholarship-rhodes-trust-universidad-de-oxford",
@@ -1146,7 +1147,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -1195,7 +1196,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -1249,7 +1250,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -1303,7 +1304,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -1354,7 +1355,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -1407,7 +1408,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -1459,7 +1460,7 @@
   ],
   "destacada": true,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -1510,7 +1511,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -1561,7 +1562,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -1612,7 +1613,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -1668,9 +1669,9 @@
   ],
   "destacada": false,
   "fuente": "web-oficial",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true,
-  "requisitos_actualizados": "2026-11-16"
+  "requisitos_actualizados": "2026-11-23"
  },
  {
   "id": "mext-becas-del-gobierno-de-japon-ministerio-de-educacion-de-japon",
@@ -1722,7 +1723,7 @@
   ],
   "destacada": true,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -1774,7 +1775,7 @@
   ],
   "destacada": true,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -1830,7 +1831,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -1881,8 +1882,8 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
-  "enlace_ok": false
+  "enlace_verificado": "2026-11-23",
+  "enlace_ok": true
  },
  {
   "id": "kaust-fellowship-king-abdullah-university-of-science-and-technology",
@@ -1934,7 +1935,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -1988,7 +1989,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -2040,7 +2041,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -2091,7 +2092,7 @@
   ],
   "destacada": true,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -2145,9 +2146,9 @@
   ],
   "destacada": true,
   "fuente": "web-oficial",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true,
-  "requisitos_actualizados": "2026-11-16"
+  "requisitos_actualizados": "2026-11-23"
  },
  {
   "id": "vanier-canada-graduate-scholarships-gobierno-de-canada",
@@ -2203,9 +2204,9 @@
   ],
   "destacada": false,
   "fuente": "web-oficial",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true,
-  "requisitos_actualizados": "2026-11-16"
+  "requisitos_actualizados": "2026-11-23"
  },
  {
   "id": "australia-awards-scholarships-gobierno-de-australia",
@@ -2254,7 +2255,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -2308,7 +2309,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -2358,7 +2359,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -2410,7 +2411,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -2462,7 +2463,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -2514,7 +2515,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -2568,7 +2569,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -2622,7 +2623,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -2675,7 +2676,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -2726,7 +2727,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -2778,7 +2779,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -2831,7 +2832,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -2881,7 +2882,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -2934,7 +2935,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -2982,7 +2983,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": false
  },
  {
@@ -3036,7 +3037,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
+  "enlace_verificado": "2026-11-23",
   "enlace_ok": true
  },
  {
@@ -3085,7 +3086,7 @@
   ],
   "destacada": false,
   "fuente": "semilla",
-  "enlace_verificado": "2026-11-16",
-  "enlace_ok": true
+  "enlace_verificado": "2026-11-23",
+  "enlace_ok": false
  }
 ]
