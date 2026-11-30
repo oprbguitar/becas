@@ -70,10 +70,11 @@
    "url": "https://www.gob.pe/pronabec"
   },
   "beca-maec-aecid-agencia-espanola-de-cooperacion-internacional": {
-   "codigo": 200,
-   "estado": "ok",
-   "nivel": "portada",
-   "url": "https://www.aecid.gob.es/"
+   "alternativa": "https://www.google.com/search?q=site%3Awww.aecid.gob.es+Beca+MAEC-AECID",
+   "codigo": 0,
+   "estado": "sin_respuesta",
+   "nivel": "declarada",
+   "url": "https://www.aecid.gob.es/es/becas-y-lectorados"
   },
   "beca-permanencia-pronabec": {
    "codigo": 200,
@@ -131,8 +132,9 @@
    "url": "https://prociencia.gob.pe/"
   },
   "becas-de-excelencia-del-gobierno-de-rusia-rossotrudnichestvo": {
-   "codigo": 200,
-   "estado": "ok",
+   "alternativa": "https://www.google.com/search?q=site%3Aeducation-in-russia.com+Becas+de+Excelencia+del+Gobierno+de+Rusia",
+   "codigo": 0,
+   "estado": "sin_respuesta",
    "nivel": "declarada",
    "url": "https://education-in-russia.com/"
   },
@@ -372,7 +374,7 @@
    "codigo": 200,
    "estado": "ok",
    "nivel": "declarada",
-   "url": "https://www.studyinkorea.go.kr/ko/main.do;jsessionid=Mv_JlN2ZDT3GiN-cxkvmAco3QF5HiCsBVYBvVd5f.studyinkorea20"
+   "url": "https://www.studyinkorea.go.kr/ko/main.do;jsessionid=UPHvbSCOb_zS-2Ntk8wtLpSStkzd-Ucdx-ibeDJC.studyinkorea10"
   },
   "google-developer-scholarship-google": {
    "codigo": 200,
@@ -509,8 +511,8 @@
   "unesco-fellowships-programme-unesco": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "portada",
-   "url": "https://www.unesco.org/en"
+   "nivel": "declarada",
+   "url": "https://www.unesco.org/en/fellowships"
   },
   "vanier-canada-graduate-scholarships-gobierno-de-canada": {
    "codigo": 200,
@@ -525,7 +527,7 @@
    "url": "https://yenchingacademy.pku.edu.cn/"
   }
  },
- "generado_en": "2026-11-23T16:53:49Z",
+ "generado_en": "2026-11-30T17:50:48Z",
  "instituciones": {
   "aalto": {
    "codigo": 200,
@@ -1001,13 +1003,13 @@
    "codigo": 200,
    "estado": "ok",
    "nivel": "declarada",
-   "url": "https://www.psl.eu/en/education"
+   "url": "https://www.psl.eu/en/education/"
   },
   "puc-chile": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://medicina.uc.cl/postgrado/especialidades-medicas/"
+   "nivel": "declarada",
+   "url": "https://admision.uc.cl/postgrado/"
   },
   "puc-rio": {
    "codigo": 200,
@@ -1236,7 +1238,7 @@
    "codigo": 200,
    "estado": "ok",
    "nivel": "descubierta",
-   "url": "https://universidadcatolica.edu.py/la-uc-realizo-la-primera-defensa-de-trabajo-final-de-posgrado-de-la-maestria-en-ciencias-actuariales-del-paraguay/"
+   "url": "https://universidadcatolica.edu.py/posgrados/"
   },
   "uca-sv": {
    "codigo": 200,
@@ -1290,7 +1292,7 @@
    "codigo": 200,
    "estado": "ok",
    "nivel": "descubierta",
-   "url": "https://postgrado.ucsp.edu.pe/programa-cat/maestrias/"
+   "url": "https://postgrado.ucsp.edu.pe/"
   },
   "ucss": {
    "codigo": 200,
@@ -1337,8 +1339,8 @@
   "udelar": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "portada",
-   "url": "https://udelar.edu.uy/"
+   "nivel": "descubierta",
+   "url": "https://udelar.edu.uy/convocatoria/becas-de-movilidad-en-china-para-investigadores-e-investigadoras-con-doctorado"
   },
   "udep": {
    "codigo": 200,
@@ -1413,10 +1415,10 @@
    "url": "https://www.uio.no/"
   },
   "uladech": {
-   "codigo": 200,
-   "estado": "ok",
+   "codigo": 503,
+   "estado": "protegido",
    "nivel": "declarada",
-   "url": "https://www.uladech.edu.pe/programas-academicos/posgrado/"
+   "url": "https://uladech.edu.pe/posgrado"
   },
   "ulima": {
    "codigo": 200,
@@ -1427,8 +1429,8 @@
   "ulisboa": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://epg.ulisboa.pt/"
+   "nivel": "declarada",
+   "url": "https://www.ulisboa.pt"
   },
   "um-my": {
    "codigo": 200,
@@ -1480,8 +1482,8 @@
    "url": "https://www.unah.edu.hn"
   },
   "unal": {
-   "codigo": 0,
-   "estado": "manual",
+   "codigo": 200,
+   "estado": "ok",
    "nivel": "manual",
    "url": "https://unal.edu.co/"
   },
@@ -1584,8 +1586,8 @@
   "unheval": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://posgrado.unheval.edu.pe/"
+   "nivel": "portada",
+   "url": "https://www.unheval.edu.pe/"
   },
   "uni": {
    "codigo": 200,
@@ -1610,7 +1612,7 @@
    "codigo": 200,
    "estado": "ok",
    "nivel": "descubierta",
-   "url": "https://unibuc.ro/descopera-tracee-un-program-international-de-masterat-dedicat-provocarilor-climatice-de-mediu-si-energetice/"
+   "url": "https://unibuc.ro/international/cursurile-de-vara-de-limba-romana-cultura-si-civilizatie-romaneasca/"
   },
   "unica": {
    "codigo": 200,
@@ -1723,8 +1725,8 @@
   "unt": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://www.epgunitru.edu.pe/"
+   "nivel": "portada",
+   "url": "https://www.unitru.edu.pe/"
   },
   "untrm": {
    "codigo": 200,
@@ -1943,8 +1945,8 @@
   "uss": {
    "codigo": 200,
    "estado": "ok",
-   "nivel": "declarada",
-   "url": "http://www.uss.edu.pe"
+   "nivel": "descubierta",
+   "url": "https://posgradouss.edu.pe/maestrias/maestria-en-administracion-de-negocios-mba"
   },
   "utdt": {
    "codigo": 200,
@@ -1971,10 +1973,11 @@
    "url": "https://utp.ac.pa/introduccion-0"
   },
   "uv": {
-   "codigo": 200,
-   "estado": "ok",
-   "nivel": "descubierta",
-   "url": "https://www.uv.es/uvmasters"
+   "alternativa": "https://www.google.com/search?q=site%3Auv.es+posgrado+maestr%C3%ADa+doctorado",
+   "codigo": 0,
+   "estado": "sin_respuesta",
+   "nivel": "portada",
+   "url": "https://www.uv.es/"
   },
   "uva-nl": {
    "codigo": 200,
@@ -2028,15 +2031,15 @@
  "resumen": {
   "becas": {
    "manual": 1,
-   "ok": 68,
+   "ok": 66,
    "protegido": 9,
-   "sin_respuesta": 8
+   "sin_respuesta": 10
   },
   "instituciones": {
-   "manual": 18,
-   "ok": 212,
-   "protegido": 9,
-   "sin_respuesta": 9
+   "manual": 17,
+   "ok": 211,
+   "protegido": 10,
+   "sin_respuesta": 10
   }
  }
 }
